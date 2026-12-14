@@ -1,0 +1,120 @@
+[
+  {
+    "title": "Aktualita - Artemis II",
+    "description": "Když akutality ve výuce základoškolské Výchovy k občanství pokračovali v devátem ročníku, věděl jsem, že já to určitě udělám na Artemis II. Tak jsem zhotovil tento majestát, který jsem prezentocal 20minut z důvodu nadměrně hodně slidu a žhavé diskuze.",
+    "category": "Aktuality",
+    "date": "2026-4",
+    "tags": ["Aktualita", "Artemis", "ZŠ", "VO", "Výchova k občanství"],
+    "file": "files/Aktualita-ArtemisII.pdf"
+  },
+
+  {
+    "title": "Aktualita - Konec odstávky EDU",
+    "description": "Pokračování mých vědecko technických aktualit na ZŠ. Jsem si vědom toho že toto téma pro znalce není moc zajímavě TwT",
+    "category": "Aktuality",
+    "date": "2025-11",
+    "tags": ["Aktualita", "Dukovany", "ZŠ", "VO", "Výchova k občanství"],
+    "file": "files/Aktualita-KonecodstavkyvEDU.pdf"
+  },
+
+  {
+    "title": "Aktualita - ULA Vulcan",
+    "description": "Moje prní aktualita na základce, a vlastně i v životě, počalo to novou učitelkou na VO. Když povídala že máme dělat aktuality na témata co nás zajímají, nemohl jsme odolat.",
+    "category": "Aktuality",
+    "date": "2024-10",
+    "tags": ["Aktualita", "ULA Vulcan", "ZŠ", "VO", "Výchova k občanství"],
+    "file": "files/Aktualita-ULAvulcan.pdf"
+  },
+
+  {
+    "title": "Artificial Islands (Uměle vytvořené ostrovy)",
+    "description": "Prezentace na angličtinu, bylo to v devítce. Pamatuji si, že si můj projev pan učitel Chrobok moc vychvaloval.",
+    "category": "Anglický Jazyk",
+    "date": "2025",
+    "tags": ["Angličtina", "Stavby"],
+    "file": "files/ArtificialIslands.pdf"
+  },
+  
+  {
+    "title": "Bigbít",
+    "description": "Na hudebku jsme měli s Honzou udělat prezentaci na vybranné téma. Jasně že jsem vybral Bigbít, paní učitelka Stejskalová si naší prezentaci vychvalovala. A samžrejmě že jsem tam zatáhl trochu elektrotechniky",
+    "category": "Hudební Výchova",
+    "date": "2026",
+    "tags": ["Bigbít", "Hudba"],
+    "file": "files/BIGBIT.pdf"
+  },
+
+  {
+    "title": "České stavovské povstání",
+    "description": "Prezentace někdy asi ze sedmičky nebo osmičky na dějepis, jediné co si pamatuji je, že učitelka chtěla po žácích ať si tu časovou osu překreslí do sešitu, a já tam jen u tabule stál a díval se na ně jak si to kreslí. PS: o tom tématu si nic nepamatuji :3",
+    "category": "Dějepis",
+    "date": "2024",
+    "tags": ["Česká historie", "Stavovské povstání"],
+    "pptx": "files/CeskeStavovskePovstani.pptx",
+    "file": "files/CeskeStavovskePovstani.pptx"
+  },
+
+  {
+    "title": "CHKO Český les",
+    "description": "Když v prvním pololetí Červinka onemocněl, dostali jsme nějakou učitelku, a ta preferovala takové ty moderní ulehčené formy výuky. No nic, tady je moje prezentace z toho období",
+    "category": "Zeměpis",
+    "date": "2025",
+    "tags": ["CHKO", "Příroda"],
+    "file": "files/CHKOCeskyLes.pdf"
+  },
+
+  {
+    "title": "CHKO Český (Čínský) les",
+    "description": "Prezentace na CHKO Český les, ale v Čínštině :/, přeložil to ze srandy Robin Josef Šafařík, ale do je delší příběh...",
+    "category": "Zeměpis",
+    "date": "2025",
+    "tags": ["Blbost"],
+    "file": "files/CHKOCinskyLes.pdf"
+  },
+
+  {
+    "title": "Energetický průmysl",
+    "description": "Po nemoci se opět vrátil Červinka, a já s klukama prezentoval Energetický průmysl.",
+    "category": "Zeměpis",
+    "date": "2026-5",
+    "tags": ["Energetika", "Průmysl"],
+    "file": "files/EnergetickyPrumysl.pdf"
+  },
+
+  {
+    "title": "Historie hudebních přehravačů",
+    "description": "Když paní učitelka Stejskalová nabídla udělat prezentaci na hudební přehravače, okamžitě se toho moje elektrotechnická a AV stránka chytla, vylezl z toho tento 50 minutový majéstát.",
+    "category": "Hudební Výchova",
+    "date": "2024",
+    "tags": ["Přehravače", "Audio", "Audiotechnika", "AV"],
+    "file": "files/HistorieHudebnichPrehravacu.pdf"
+  },
+
+  {
+    "title": "Prezentace k obhajobě - Jádro, Energie budoucnosti.",
+    "description": "Po celém roku dělání závěrečné práce, jsem ji obhájil, a panu zástupce jsem ohromil. Povídal mi, že by takovou obhajobu záviděli i na prestižním gymnáziu. Dokonce si mojí obhajobu dal i nakonec dne, aby mněl na mně víc času, a to rozhodnutí se mu vyplatilo.",
+    "category": "Závěrečná Práce ZŠ Pod Marjánkou", 
+    "date": "2026-6",
+    "tags": ["Jaderná energetika", "Jaderná fyzika", "Závěrečná práce", "ZŠ"],
+    "file": "files/JadroEnergieBudoucnosti.pdf"
+  },
+
+  {
+    "title": "Závěrečná Práce - Jádro, Energie budoucnosti.",
+    "description": "Dlouhá doby přípravy, věčné rešerše a psaní, spousta konzultací a řada Fyzikální čtvrtků - to stálo za vznikem této práce. Děkuji moc ZŠ Pod Marjánkou",
+    "category": "Závěrečná Práce ZŠ Pod Marjánkou", 
+    "date": "2026-6",
+    "tags": ["Jaderná energetika", "Jaderná fyzika", "Závěrečná práce", "ZŠ"],
+    "file": "files/ZaverecnaPrace.pdf"
+  },
+
+  {
+    "title": "3D Tisk a G-Code",
+    "description": "Prezentace do hodiny informatiky na Gymnáziu Arabská - Je dost možný že se vám ta prezentace zobrazí mizerně. Kdyby náhodou se to odmítalo rozjet tak je zde i [odkaz na Google Slides](https://docs.google.com/presentation/d/1udssPHsITrFhBZ_nufrHWjnoxthxo-sL7avAyDG0sFc/edit?usp=sharing)",
+    "category": "G-Informatika", 
+    "date": "2026-12-14",
+    "tags": ["3D Tisk", "G-Code", "Syntax"],
+    "pptx": "files/G-Code.pptx",
+    "file": "files/G-Code.pptx"
+  }
+]

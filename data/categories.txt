@@ -1,0 +1,20 @@
+# Kategorie vlevo. Každé odsazení o 2 mezery = o úroveň níž.
+# Pořadí zůstane takové, jak je napsáno tady.
+Gymplácké Prezentace
+  G-Informatika
+Základoškolské Prezentace
+  Fyzika
+  Zeměpis
+  Biologie
+  Humanitní Předměty
+    Jazyky
+      Český Jazyk
+      Anglický Jazyk
+      Německý Jazyk
+    Dějepis
+    Výchova k Občanství
+      Aktuality
+    Hudební Výchova
+    Výchova ke Zdraví
+"Odborné" Práce
+  Závěrečná Práce ZŠ Pod Marjánkou

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dokumentárium Lukáše Horáka</title>
+  <meta name="description" content="Přednášky, prezentace a odborné práce Lukáše Horáka.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="page">
+  <header class="head">
+    <img class="logo" src="img/logo_dokumentarium.png" alt="Dokumentárium" onerror="this.hidden=true">
+    <div>
+      <h1><a href="./">Dokumentárium Lukáše Horáka</a></h1>
+      <p>Hlavní web <a href="https://www.lukashorak.net">www.lukashorak.net</a></p>
+    </div>
+  </header>
+
+  <!-- Pruh s textovou reklamou (projíždí): text upravte v prvním <span> -->
+  <div class="ad"><div class="track"><span>VLČR je nezávislá studentská iniciativa, která si klade za cíl podpořit vzdělávání a rozvoj mladých lidí v České republice. - Více informací naleznete na <b>www.vzdelanylid.cz</b></span></div></div>
+
+  <div class="cols">
+    <aside class="pane"><h2>Kategorie</h2><nav id="tree" class="tree" aria-label="Kategorie"></nav></aside>
+
+    <main>
+      <div id="listView">
+        <label for="search" class="find">Hledat:</label>
+        <input id="search" type="search" autocomplete="off">
+        <div id="active" class="active" hidden></div>
+        <p id="count" class="count" aria-live="polite"></p>
+        <div id="results"></div>
+        <p id="empty" class="note" hidden>Nic nenalezeno. Zkuste jiné slovo nebo zrušte filtr.</p>
+      </div>
+
+      <section id="detail" hidden>
+        <a href="#" class="back">« Zpět na seznam</a>
+        <h2 id="dTitle"></h2>
+        <div id="modes" class="modes" hidden><span id="modeBtns"></span><button id="mFull" type="button" hidden>Celá obrazovka</button></div>
+        <div id="stage" class="stage" hidden>
+          <div class="bar">
+            <button id="first" type="button" title="První strana">|«</button>
+            <button id="prev" type="button">‹ Předchozí</button>
+            <input id="pageIn" type="number" min="1" value="1" aria-label="Číslo strany">
+            <span id="pos">/ 0</span>
+            <button id="next" type="button">Další ›</button>
+            <button id="last" type="button" title="Poslední strana">»|</button>
+            <button id="thumbBtn" type="button">Miniatury</button>
+            <button id="fullCtl" type="button" title="Celá obrazovka s malým ovládacím panelem">Prezentovat s ovládáním</button>
+            <button id="full" type="button" title="Čistá celá obrazovka, jen prezentace (F5)">▶ Prezentovat</button>
+          </div>
+          <div class="body">
+            <div id="thumbs" class="thumbs"></div>
+            <div id="view" class="view"><canvas id="canvas"></canvas></div>
+          </div>
+          <div id="ctl" class="ctl"><button id="cPrev" type="button" aria-label="Předchozí">‹</button><span id="cPos"></span><button id="cNext" type="button" aria-label="Další">›</button><button id="cExit" type="button" aria-label="Ukončit">✕</button></div>
+        </div>
+        <div id="media" class="media" hidden></div>
+        <p id="note" class="note" hidden></p>
+        <div class="card">
+          <div id="dMeta" class="meta"></div>
+          <p id="dDesc"></p>
+          <div id="dTags" class="tags"></div>
+          <p class="dl">
+            <a id="dFile" class="btn" hidden>Stáhnout soubor</a>
+            <a id="dLink" class="btn" target="_blank" rel="noopener" hidden>Další odkaz</a>
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <footer>© Lukáš Horák</footer>
+</div>
+
+<script src="scripts/vendor/pdf.min.js"></script>
+<script src="scripts/util.js"></script>
+<script src="scripts/viewer.js"></script>
+<script src="scripts/ticker.js"></script>
+<script src="scripts/main.js"></script>
+</body>
+</html>
